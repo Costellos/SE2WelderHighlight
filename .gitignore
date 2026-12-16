@@ -1,0 +1,7 @@
+bin/
+obj/
+dist/
+.vs/
+*.user
+Game2Dir.local.props
+Harmony.local.props
